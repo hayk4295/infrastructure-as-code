@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "resources": [
+    {"kind": "directory", "path": "logs"},
+    {"kind": "file", "path": "service/settings.ini", "content": "[server]\nlisten = 127.0.0.1:8080\n"},
+    {"kind": "file", "path": "service/index.html", "content": "<!doctype html><title>Local IaC Lab</title><h1>It works</h1>\n"}
+  ]
+}
